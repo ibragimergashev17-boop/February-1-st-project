@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Azim</title>
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <h2 class="logo">WATCH</h2>
+    <ul>
+      <li>Home</li>
+      <li>Favourites</li>
+      <li>Trending</li>
+      <li>Coming soon</li>
+    </ul>
+
+    <div class="bottom">
+      <p>Settings</p>
+      <p>Logout</p>
+    </div>
+  </aside>
+
+  
+  <main class="main">
+   
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Harry Potter</h1>
+        <p>2001 | Fantasy | Family</p>
+        <button>Watch now</button>
+      </div>
+    </section>
+
+    <section class="films">
+      <h2>Films</h2>
+      <input 
+  type="text" 
+  id="search"
+  class="search"
+  placeholder="Search movie..."
+>
+
+      <div id="films-list" class="films-list"></div>
+    </section>
+  </main>
+</div>
+
+<script src="./films.js"></script>
+</body>
+</html>
